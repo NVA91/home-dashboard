@@ -1,0 +1,29 @@
+[
+  {
+    "id": "transfer_btn",
+    "title": "Daten Transfer",
+    "icon": "import_export",
+    "color": "primary",
+    "type": "button", 
+    "script": "transfer_files.sh",
+    "description": "Kopiert Daten von A nach B"
+  },
+  {
+    "id": "plex_restart",
+    "title": "Plex Neustart",
+    "icon": "movie",
+    "color": "negative",
+    "type": "confirm_button",
+    "script": "restart_plex.sh",
+    "description": "Startet den Plex Service neu"
+  },
+  {
+    "id": "server_status",
+    "title": "System Check",
+    "icon": "health_and_safety",
+    "color": "info",
+    "type": "display",
+    "script": "check_health.sh",
+    "interval": 60
+  }
+]

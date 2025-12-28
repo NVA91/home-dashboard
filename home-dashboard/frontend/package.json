@@ -1,0 +1,23 @@
+{
+  "name": "home-dashboard-frontend",
+  "version": "0.0.1",
+  "description": "Mobile First Dashboard",
+  "productName": "Home Dashboard",
+  "author": "User",
+  "private": true,
+  "scripts": {
+    "dev": "quasar dev",
+    "build": "quasar build"
+  },
+  "dependencies": {
+    "@quasar/extras": "^1.0.0",
+    "axios": "^1.0.0",
+    "quasar": "^2.0.0",
+    "vue": "^3.0.0",
+    "vue-router": "^4.0.0"
+  },
+  "devDependencies": {
+    "@quasar/app-vite": "^1.0.0",
+    "vite": "^2.0.0"
+  }
+}

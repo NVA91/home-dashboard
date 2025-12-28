@@ -1,0 +1,25 @@
+version: '3.8'
+
+services:
+  backend:
+    build: ./backend
+    volumes:
+      - ${HOST_SCRIPT_DIR}:/app/scripts
+      - ${HOST_LOG_DIR}:/app/logs
+      - ./config:/app/config
+      - ./data:/app/data
+      - ${HOST_DATA_SOURCE}:/mnt/source
+      - ${HOST_DATA_DEST}:/mnt/dest
+    env_file:
+      - .env
+    ports:
+      - "${PORT_BACKEND}:8000"
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "${PORT_FRONTEND}:80"
+    depends_on:
+      - backend
+    environment:
+      - VITE_API_URL=http://localhost:${PORT_BACKEND}

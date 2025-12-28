@@ -1,0 +1,17 @@
+{
+  "title": "Mein Home Dashboard",
+  "buttons": [
+    {
+      "id": "transfer",
+      "label": "Dateien Transferieren",
+      "icon": "move_to_inbox",
+      "color": "primary"
+    },
+    {
+      "id": "reboot",
+      "label": "Server Neustart",
+      "icon": "restart_alt",
+      "color": "negative"
+    }
+  ]
+}
